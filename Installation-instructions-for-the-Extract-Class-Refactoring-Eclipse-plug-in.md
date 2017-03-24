@@ -11,10 +11,10 @@ ExtC makes use of the following open-source packages.  The libraries are include
 
 ## Eclipse Plugins
 
-  * [http://sourceforge.net/projects/metrics2/ net.sourceforge.metrics]  collects software metrics and can store them to a database.  An alpha version of the 2.0 release is provided with extc in the Downloads page.  License - CPL1.0, the same license as Eclipse itself .
-  * [http://db.apache.org/derby/ Apache Derby] or.g.apache.derby.core 10.5.3 (optional) provides database functionality.  License - [http://www.apache.org/licenses/ Apache License, Version 2.0]
-  * [http://db.apache.org/derby/ Apache Derby] org.apache.derby.plugin.doc (optional) provides database functionality.  License - [http://www.apache.org/licenses/ Apache License, Version 2.0]
-  * [http://db.apache.org/derby/ Apache Derby] org.apache.derby.ui (optional) provides database functionality.  License - [http://www.apache.org/licenses/ Apache License, Version 2.0]
+  * [net.sourceforge.metrics](http://sourceforge.net/projects/metrics2/)  collects software metrics and can store them to a database.  An alpha version of the 2.0 release is provided with extc in the Downloads page.  License - CPL1.0, the same license as Eclipse itself .
+  * [Apache Derby](http://db.apache.org/derby/) org.apache.derby.core 10.5.3 (optional) provides database functionality.  License - [http://www.apache.org/licenses/ Apache License, Version 2.0]
+  * [Apache Derby](http://db.apache.org/derby/) org.apache.derby.plugin.doc (optional) provides database functionality.  License - [http://www.apache.org/licenses/ Apache License, Version 2.0]
+  * [Apache Derby](http://db.apache.org/derby/) org.apache.derby.ui (optional) provides database functionality.  License - [http://www.apache.org/licenses/ Apache License, Version 2.0]
 
 ## Libraries
   * [http://www.phylosoft.org/archaeopteryx/ Archaeopteryx/forester] provides dendrogram viewing functionality.  License - GNU Lesser General Public License 2.1
