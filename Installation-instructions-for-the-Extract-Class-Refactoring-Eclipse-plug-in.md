@@ -55,7 +55,7 @@ ExtC recognizes the following properties:
   *extc.project.root* indicates where files should be read or written by default, e.g. graph images.
   *extc.properties*  indicates the location of a property file that contains additional customizable parameters.
 
-# Example Property File (extc.properties)
+## Example Property File (extc.properties)
 Most of these properties can be modified via the Graph View of the UI.  They are mostly for convenience for setting preferences or for running in batch mode.
 
     ### Parameters influencing the graph construction and display
