@@ -10,4 +10,4 @@ refactoring large classes.
 THIS PROJECT IS UNDERGOING SIGNIFICANT CHANGE TO ADAPT TO SEVERAL
 YEARS WORTH OF CHANGES TO ECLIPSE.  THIS FILE IS UNDER CONSTRUCTION.
 
-Licensing
+[ExtC licensing](https://github.com/kcassell2001/extc/wiki/License-for-ExtC-(BSD-%223-clause%22)) is via the BSD "3 clause" license.
