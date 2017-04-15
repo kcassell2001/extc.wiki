@@ -17,10 +17,10 @@ ExtC makes use of the following open-source packages.  The libraries are include
   * [Apache Derby](http://db.apache.org/derby/) org.apache.derby.ui (optional) provides database functionality.  License - [Apache License, Version 2.0](http://www.apache.org/licenses/)
 
 ## Libraries
-  * [http://www.phylosoft.org/archaeopteryx/ Archaeopteryx/forester] provides dendrogram viewing functionality.  License - GNU Lesser General Public License 2.1
-  * [http://larvalabs.com/collections/ Collections-generic-4.0.1] is a general-purpose collections package required by Jung.  License - [Apache License, Version 2.0](http://www.apache.org/licenses/)
-  * [http://acs.lbl.gov/software/colt/ colt-1.2.0] scientific computing package is required by JUNG.  License [http://acs.lbl.gov/software/colt/license.html here].
-  * [http://gee.cs.oswego.edu/dl/classes/EDU/oswego/cs/dl/util/concurrent/intro.html concurrent-1.3.4.jar] contains utility   packages for concurrent programming and is required by JUNG.   No license required.
+  * [Archaeopteryx/forester](http://www.phylosoft.org/archaeopteryx/) provides dendrogram viewing functionality.  License - GNU Lesser General Public License 2.1
+  * [Collections-generic-4.0.1](http://larvalabs.com/collections/) is a general-purpose collections package required by Jung.  License - [Apache License, Version 2.0](http://www.apache.org/licenses/)
+  * [colt-1.2.0](http://acs.lbl.gov/software/colt/) scientific computing package is required by JUNG.  License [http://acs.lbl.gov/software/colt/license.html here].
+  * [concurrent-1.3.4.jar](http://gee.cs.oswego.edu/dl/classes/EDU/oswego/cs/dl/util/concurrent/intro.html) contains utility packages for concurrent programming and is required by JUNG.   No license required.
   * [epsdump](http://www.jibble.org/epsgraphics/) provides a way to dump java graphics to an EPS file.  License - formerly GPL, now has a license fee.
   * [json-extracts](http://www.json.org/java/index.html) provides a data interchange format.  License [here](https://github.com/douglascrockford/JSON-java).
   * [jung 2.0](http://jung.sourceforge.net/)  provides graph visualizations, algorithms, and more. License - [Berkeley Software Distribution (BSD) license](http://jung.sourceforge.net/site/jung-graph-impl/license.html). 
